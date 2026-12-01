@@ -3,11 +3,11 @@ const CONFIG = {
   brand: "RH Nursing & Home Care",
   shortBrand: "RH Nursing",
   tagline: "Govt. Registered & Certified Home Nursing Service in BD",
-  phoneText: "+880 1700-000000",
-  phoneTel: "+8801700000000",
-  whatsapp: "8801700000000", // without +
-  email: "info@rhnursingcare.com",
-  address: "House 12, Road 5, Dhanmondi, Dhaka-1205, Bangladesh",
+  phoneText: "+880 1718-130453",
+  phoneTel: "+880 1718-130453",
+  whatsapp: "+880 1718-130453", // without +
+  email: "mohammadakashahmed130@gmail.com",
+  address: "House 184, Road 5, Kadamtali, Dhaka-1200, Bangladesh",
   singleVisitFrom: "৳800",
 };
 
