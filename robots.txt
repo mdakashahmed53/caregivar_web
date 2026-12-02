@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.rhnursingcare.com/sitemap.xml
+Sitemap: https://mdakashahmed53.github.io/caregivar_web/sitemap.xml
